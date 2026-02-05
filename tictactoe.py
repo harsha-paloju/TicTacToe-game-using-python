@@ -24,12 +24,7 @@ def check_winner(b):
         return 0
     else:
         return -1
-
-
-
-
 moves=0
-
 
 a=[[0,0],[0,1],[0,2],[1,0],[1,1],[1,2],[2,0],[2,1],[2,2]]
 ask=input("Do you want to start the game (Y/N):")
@@ -38,10 +33,8 @@ if ask=="y" or ask=="Y":
     b=create_board()
     print(b)
     print()
-    while moves<5:
-        
-        
-        
+    while True:
+    
         if not(a):
             break
         ul=user_move()
@@ -63,8 +56,6 @@ if ask=="y" or ask=="Y":
             print()
             break
             
-        
-        
         cl=computer_move(a)
         cr=cl[0]
         cc=cl[1]
@@ -78,13 +69,9 @@ if ask=="y" or ask=="Y":
             print("****** GAME DRAWN ********")
             print()
             
-                
-                
         b[cr,cc]="O"
         a.remove([cr,cc])
-        
     
-        
         print(b)
         print()
         
@@ -102,7 +89,7 @@ if ask=="y" or ask=="Y":
             print()
             break
         
-        moves+=1
+        
     if check_winner(b)==-1:
         print("****** GAME DRAWN *****")
             
@@ -111,7 +98,7 @@ if ask=="y" or ask=="Y":
 
 elif ask=="n" or ask=="N":
     print()
-    print("sare aadaku dengey")
+    print("ok!!!")
     print()
     
 
